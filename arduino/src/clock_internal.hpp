@@ -1,7 +1,7 @@
 #pragma once
 #include "main.h"
 #include <Arduino.h>
-#include "RTC.h" // TODO: add RTC sync from example project
+#include "RTC.h"
 #include "publisher_mqtt.h"
 
 class Clock_internal {
